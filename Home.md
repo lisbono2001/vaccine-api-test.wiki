@@ -1,5 +1,5 @@
 # Welcome to the APITest wiki!
-this is test project for test APIs of [Suchon Site/Server](https://github.com/SuchonSite/Server) In this project I used Jest as the main testing tool in unit testing and mock testing practice.
+this is test project for test APIs of [Suchon Site/Server](https://github.com/SuchonSite/Server) In this project I used Jest as the main testing tool.
 
 ## Getting Started
 1. [Home](https://github.com/lisbono2001/APITest/wiki)
