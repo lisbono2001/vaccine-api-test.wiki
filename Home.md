@@ -1,4 +1,4 @@
-# Welcome to the APITest wiki!
+# Welcome to the Vaccine-API-Test wiki!
 this is test project for test APIs of [Suchon Site/Server](https://github.com/SuchonSite/Server) In this project I used Jest which is a Javascript testing tool as the main testing tool.
 
 ## Getting Started
